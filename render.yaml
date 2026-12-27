@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: gloow-beauty-agendamento
+    env: static
+    buildCommand: ""
+    staticPublishPath: .
